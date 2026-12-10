@@ -1,7 +1,7 @@
 # shrike-comms-lab
 
 One small embedded project for the **Shrike Lite** (RP2040 Cortex-M0+ 133 MHz + FPGA, USB-C)
-that exercises every item in the Solar Group *Embedded Software Developer* job description:
+that exercises every item in the  *Embedded Software Developer* job description:
 Embedded C firmware, serial interfaces, a Linux host application, scripting, cross-compilation,
 testing and defect reporting.
 
